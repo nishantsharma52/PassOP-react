@@ -20,7 +20,7 @@ const Navbar = () => {
                 <button className='text-white bg-green-700 my-5 mx-2 rounded-md flex justify-between items-center ring-white ring'>
                     <img className='invert w-10 p-1' src="icons/github.svg" alt="github logo" />
                     {/* <span className='font-bold px-2'>Github</span> */}
-                    <a className='font-bold px-2' href='https://github.com/sushantpal005-pixel' target='_blank' >Github</a>
+                    <a className='font-bold px-2' href='https://github.com/nishantsharma52' target='_blank' >Github</a>
                 </button>
             </div>
         </nav>
